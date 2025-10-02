@@ -1,0 +1,87 @@
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 10px;
+}
+
+.todo-item {
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+    border-radius: 8px !important;
+}
+
+.todo-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item.done {
+    background-color: #f8f9fa;
+}
+
+.todo-item.done .todo-title {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+.todo-tags {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.todo-tag {
+    background-color: #e9ecef;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    color: #495057;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+}
+
+.status-todo {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-in-progress {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-done {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.btn-group {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+#userInfo {
+    font-weight: 500;
+    color: #6c757d;
+}
+
+.todo-actions {
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.todo-item:hover .todo-actions {
+    opacity: 1;
+} 
